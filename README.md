@@ -74,21 +74,28 @@ VS Code extensions plus GitHub Copilot and Claude Code plug-ins — prompt templ
 <sub><code>al</code>&nbsp;&nbsp;<code>copilot</code>&nbsp;&nbsp;<code>claude-code</code>&nbsp;&nbsp;<code>vscode</code>&nbsp;&nbsp;<code>business-central</code></sub>
 </td>
 <td width="50%" valign="top">
-<b>☁️&nbsp;&nbsp;<a href="https://github.com/stars/mbaic/lists/bc-al-codespaces">BC AL Codespaces</a></b><br><br>
-Ready-to-fork Business Central PTE template for cloud development in GitHub Codespaces — publish straight to a BC Online sandbox, no local tooling required<br><br>
-<sub><code>codespaces</code>&nbsp;&nbsp;<code>al</code>&nbsp;&nbsp;<code>business-central</code>&nbsp;&nbsp;<code>cloud-dev</code></sub>
+<b>🖼️&nbsp;&nbsp;<a href="https://github.com/stars/mbaic/lists/gh-copilot-canvases">GitHub Copilot Canvases</a></b><br><br>
+Canvas extensions for the GitHub Copilot app — small interactive apps that you and the agent work in together, such as turning a release into a customer email or your GitHub activity into a standup note<br><br>
+<sub><code>copilot-app</code>&nbsp;&nbsp;<code>canvas</code>&nbsp;&nbsp;<code>agents</code>&nbsp;&nbsp;<code>node.js</code></sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<b>🧪&nbsp;&nbsp;<a href="https://github.com/stars/mbaic/lists/bc-al-demos">BC AL Demos</a></b><br><br>
-Business Central AL sample apps demonstrating real-world extension patterns — main extension, automated test suite, and Contoso demo data — a practical reference for building and validating PTE solutions<br><br>
-<sub><code>al</code>&nbsp;&nbsp;<code>business-central</code>&nbsp;&nbsp;<code>samples</code>&nbsp;&nbsp;<code>testing</code></sub>
+<b>☁️&nbsp;&nbsp;<a href="https://github.com/stars/mbaic/lists/bc-al-codespaces">BC AL Codespaces</a></b><br><br>
+Ready-to-fork Business Central PTE template for cloud development in GitHub Codespaces — publish straight to a BC Online sandbox, no local tooling required<br><br>
+<sub><code>codespaces</code>&nbsp;&nbsp;<code>al</code>&nbsp;&nbsp;<code>business-central</code>&nbsp;&nbsp;<code>cloud-dev</code></sub>
 </td>
 <td width="50%" valign="top">
 <b>⚙️&nbsp;&nbsp;<a href="https://github.com/stars/mbaic/lists/bc-al-automation">BC AL Automation</a></b><br><br>
 PowerShell tooling for managing local Business Central Docker containers, plus AL Workspace CLI demos for compiling and mapping multi-app workspaces without VS Code<br><br>
 <sub><code>powershell</code>&nbsp;&nbsp;<code>docker</code>&nbsp;&nbsp;<code>al-cli</code>&nbsp;&nbsp;<code>business-central</code></sub>
+</td>
+</tr>
+<tr>
+<td width="100%" colspan="2" valign="top">
+<b>🧪&nbsp;&nbsp;<a href="https://github.com/stars/mbaic/lists/bc-al-demos">BC AL Demos</a></b><br><br>
+Business Central AL sample apps demonstrating real-world extension patterns — main extension, automated test suite, and Contoso demo data — a practical reference for building and validating PTE solutions<br><br>
+<sub><code>al</code>&nbsp;&nbsp;<code>business-central</code>&nbsp;&nbsp;<code>samples</code>&nbsp;&nbsp;<code>testing</code></sub>
 </td>
 </tr>
 </table>
