@@ -93,7 +93,7 @@ PowerShell and MCP tooling for local Business Central Docker containers, plus AL
 </tr>
 <tr>
 <td width="100%" colspan="2" valign="top">
-<b>🧪&nbsp;&nbsp;<a href="https://github.com/stars/mbaic/lists/bc-al-sample-apps">BC AL Sample Apps</a></b><br><br>
+<b>🧪&nbsp;&nbsp;<a href="https://github.com/stars/mbaic/lists/bc-al-sample">BC AL Sample Apps</a></b><br><br>
 Business Central AL sample apps showing real-world PTE patterns — extension, automated tests, and Contoso demo data — including certification, inspection, rewards, and PrintVis dashboards<br><br>
 <sub><code>al</code>&nbsp;&nbsp;<code>business-central</code>&nbsp;&nbsp;<code>samples</code>&nbsp;&nbsp;<code>testing</code></sub>
 </td>
