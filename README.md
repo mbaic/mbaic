@@ -66,6 +66,8 @@ flowchart LR
 
 > Tools and experiments from my BC and AI development work.
 
+> Tools and experiments from my BC and AI development work.
+
 <table>
 <tr>
 <td width="50%" valign="top">
@@ -80,6 +82,13 @@ Canvas plug-ins for the GitHub Copilot app — small interactive apps you and th
 </td>
 </tr>
 <tr>
+<td width="100%" colspan="2" valign="top">
+<b>🧪&nbsp;&nbsp;<a href="https://github.com/stars/mbaic/lists/bc-al-sample">BC AL Sample Apps</a></b><br><br>
+Business Central AL sample apps showing real-world PTE patterns — extension, automated tests, and Contoso demo data — including certification, inspection, rewards, and PrintVis dashboards<br><br>
+<sub><code>al</code>&nbsp;&nbsp;<code>business-central</code>&nbsp;&nbsp;<code>samples</code>&nbsp;&nbsp;<code>testing</code></sub>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <b>☁️&nbsp;&nbsp;<a href="https://github.com/stars/mbaic/lists/bc-al-codespaces">BC AL Codespaces</a></b><br><br>
 Ready-to-fork Business Central PTE template for cloud development in GitHub Codespaces — publish straight to a BC Online sandbox, no local tooling required<br><br>
@@ -89,13 +98,6 @@ Ready-to-fork Business Central PTE template for cloud development in GitHub Code
 <b>⚙️&nbsp;&nbsp;<a href="https://github.com/stars/mbaic/lists/bc-al-automation">BC AL Automation</a></b><br><br>
 PowerShell and MCP tooling for local Business Central Docker containers, plus AL CLI workspace demos for compiling and mapping multi-app workspaces without VS Code<br><br>
 <sub><code>powershell</code>&nbsp;&nbsp;<code>mcp</code>&nbsp;&nbsp;<code>docker</code>&nbsp;&nbsp;<code>al-cli</code>&nbsp;&nbsp;<code>business-central</code></sub>
-</td>
-</tr>
-<tr>
-<td width="100%" colspan="2" valign="top">
-<b>🧪&nbsp;&nbsp;<a href="https://github.com/stars/mbaic/lists/bc-al-sample">BC AL Sample Apps</a></b><br><br>
-Business Central AL sample apps showing real-world PTE patterns — extension, automated tests, and Contoso demo data — including certification, inspection, rewards, and PrintVis dashboards<br><br>
-<sub><code>al</code>&nbsp;&nbsp;<code>business-central</code>&nbsp;&nbsp;<code>samples</code>&nbsp;&nbsp;<code>testing</code></sub>
 </td>
 </tr>
 </table>
