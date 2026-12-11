@@ -66,8 +66,6 @@ flowchart LR
 
 > Tools and experiments from my BC and AI development work.
 
-> Tools and experiments from my BC and AI development work.
-
 <table>
 <tr>
 <td width="50%" valign="top">
