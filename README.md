@@ -69,13 +69,13 @@ flowchart LR
 <table>
 <tr>
 <td width="50%" valign="top">
-<b>🤖&nbsp;&nbsp;<a href="https://github.com/stars/mbaic/lists/bc-al-vsc-gh-copilot-toolkit">Agentic Coding Toolkits</a></b><br><br>
-VS Code extensions plus GitHub Copilot and Claude Code plug-ins — prompt templates, instructions, skills, and autonomous agents for AL development in Business Central<br><br>
+<b>🤖&nbsp;&nbsp;<a href="https://github.com/stars/mbaic/lists/bc-al-agentic-toolkits">BC AL Agentic Toolkits</a></b><br><br>
+GitHub Copilot, Claude Code and VS Code toolkits for AL in Business Central — agents, skills, prompts, instructions, review plug-ins, and loop/graph engineering demos<br><br>
 <sub><code>al</code>&nbsp;&nbsp;<code>copilot</code>&nbsp;&nbsp;<code>claude-code</code>&nbsp;&nbsp;<code>vscode</code>&nbsp;&nbsp;<code>business-central</code></sub>
 </td>
 <td width="50%" valign="top">
-<b>🖼️&nbsp;&nbsp;<a href="https://github.com/stars/mbaic/lists/gh-copilot-canvases">GitHub Copilot Canvases</a></b><br><br>
-Canvas extensions for the GitHub Copilot app — small interactive apps that you and the agent work in together, such as turning a release into a customer email or your GitHub activity into a standup note<br><br>
+<b>🖼️&nbsp;&nbsp;<a href="https://github.com/stars/mbaic/lists/copilot-app-canvases">Copilot App Canvases</a></b><br><br>
+Canvas plug-ins for the GitHub Copilot app — small interactive apps you and the agent work in together, from turning a release into a customer email to your git history as a night sky<br><br>
 <sub><code>copilot-app</code>&nbsp;&nbsp;<code>canvas</code>&nbsp;&nbsp;<code>agents</code>&nbsp;&nbsp;<code>node.js</code></sub>
 </td>
 </tr>
@@ -87,14 +87,14 @@ Ready-to-fork Business Central PTE template for cloud development in GitHub Code
 </td>
 <td width="50%" valign="top">
 <b>⚙️&nbsp;&nbsp;<a href="https://github.com/stars/mbaic/lists/bc-al-automation">BC AL Automation</a></b><br><br>
-PowerShell tooling for managing local Business Central Docker containers, plus AL Workspace CLI demos for compiling and mapping multi-app workspaces without VS Code<br><br>
-<sub><code>powershell</code>&nbsp;&nbsp;<code>docker</code>&nbsp;&nbsp;<code>al-cli</code>&nbsp;&nbsp;<code>business-central</code></sub>
+PowerShell and MCP tooling for local Business Central Docker containers, plus AL CLI workspace demos for compiling and mapping multi-app workspaces without VS Code<br><br>
+<sub><code>powershell</code>&nbsp;&nbsp;<code>mcp</code>&nbsp;&nbsp;<code>docker</code>&nbsp;&nbsp;<code>al-cli</code>&nbsp;&nbsp;<code>business-central</code></sub>
 </td>
 </tr>
 <tr>
 <td width="100%" colspan="2" valign="top">
-<b>🧪&nbsp;&nbsp;<a href="https://github.com/stars/mbaic/lists/bc-al-demos">BC AL Demos</a></b><br><br>
-Business Central AL sample apps demonstrating real-world extension patterns — main extension, automated test suite, and Contoso demo data — a practical reference for building and validating PTE solutions<br><br>
+<b>🧪&nbsp;&nbsp;<a href="https://github.com/stars/mbaic/lists/bc-al-sample-apps">BC AL Sample Apps</a></b><br><br>
+Business Central AL sample apps showing real-world PTE patterns — extension, automated tests, and Contoso demo data — including certification, inspection, rewards, and PrintVis dashboards<br><br>
 <sub><code>al</code>&nbsp;&nbsp;<code>business-central</code>&nbsp;&nbsp;<code>samples</code>&nbsp;&nbsp;<code>testing</code></sub>
 </td>
 </tr>
